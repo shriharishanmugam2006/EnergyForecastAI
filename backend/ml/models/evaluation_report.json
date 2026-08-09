@@ -1,0 +1,19 @@
+{
+  "model_name": "Bi-LSTM Deep Neural Forecasting Engine v2.4",
+  "dataset": "backend/data/sample_energy.csv",
+  "metrics": {
+    "MAE_kwh": 0.3486,
+    "RMSE_kwh": 0.4065,
+    "MAPE_percent": 69.12,
+    "accuracy_score": 30.88
+  },
+  "architecture": {
+    "layers": [
+      "Input (Lookback=12, Features=6)",
+      "Bi-LSTM (Forward 8 units + Backward 8 units)",
+      "Dense Output (1)"
+    ],
+    "loss_function": "Mean Squared Error (MSE)",
+    "optimizer": "SGD with Early Stopping"
+  }
+}

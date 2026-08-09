@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-base: #08111F;
+    --bg-surface: #0D1728;
+    --bg-card: #121D30;
+    --bg-card-hover: #17263F;
+    --border-color: #1E293B;
+    --text-primary: #FFFFFF;
+    --text-secondary: #94A3B8;
+  }
+
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08111F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Custom styling utilities */
+.glass-card {
+  background-color: #121D30;
+  border: 1px solid #1E293B;
+  border-radius: 1rem;
+}
+
+.glass-card-hover {
+  transition: all 0.2s ease-in-out;
+}
+
+.glass-card-hover:hover {
+  background-color: #17263F;
+  border-color: #334155;
+  transform: translateY(-2px);
+}
+

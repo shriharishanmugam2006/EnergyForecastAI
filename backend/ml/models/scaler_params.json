@@ -1,0 +1,26 @@
+{
+  "energy_kwh": {
+    "min": 0.24,
+    "max": 1.42
+  },
+  "voltage": {
+    "min": 226.5,
+    "max": 231.0
+  },
+  "current": {
+    "min": 1.0,
+    "max": 6.3
+  },
+  "power": {
+    "min": 240.0,
+    "max": 1420.0
+  },
+  "temperature": {
+    "min": 25.3,
+    "max": 33.8
+  },
+  "appliance_usage": {
+    "min": 0.08,
+    "max": 0.88
+  }
+}
